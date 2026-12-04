@@ -247,4 +247,5 @@ Together, these resources create a decentralized AI ecosystem capable of competi
 > *Built by the community.*
 >
 > **Powered by Alpha Artificial Intelligence.**
+     
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
